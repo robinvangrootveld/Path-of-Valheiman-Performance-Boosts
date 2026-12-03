@@ -2,7 +2,7 @@
 
 ## v2.3.5
 
-* **Clearer Mod-Overlap Startup Notices:** The startup BepInEx console notification now lists any performance feature that stepped aside and names the mod it stepped aside for, giving you a clear choice to keep that mod active or disable it to use our feature instead. This will improve compatibility in larger modpacks.
+* **Clearer Mod-Overlap Startup Notices:** The startup BepInEx console notification now lists any performance feature that stepped aside and names the mod it stepped aside for, giving you a clear choice to keep that mod active or disable it to use boosts feature(s) instead. This will improve compatibility in larger modpacks.
 
 ---
 
