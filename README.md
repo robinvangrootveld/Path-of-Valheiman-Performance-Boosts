@@ -3,7 +3,6 @@
 
 ![Mod Application and its Performance Pillars](https://raw.githubusercontent.com/robinvangrootveld/Path-of-Valheiman-Performance-Boosts/main/slide_02_mod_application_and_pillars.gif)
 
-![Zero-Interference](https://raw.githubusercontent.com/robinvangrootveld/Path-of-Valheiman-Performance-Boosts/main/slide_03_zero_interference.gif)
 
 ---
 <!-- POV_SLIDES_END -->
@@ -29,9 +28,11 @@
 
 *(See the **Changelog** tab for full release notes.)*
 
-### What Changed in v4.0.0 (Standalone vs. v3.0.0)
+### v4.0.0
 
-Version 4.0.0 is our biggest leap yet for players running **Performance Boosts on its own**—no ValheimAVX or external frame generation required. Tested back-to-back on the same PC, world, and maxed endgame Path of Valheiman build, v4.0.0 delivers noticeably steadier frame pacing across exploration, sieges, and heavy world loading compared to v3.0.0.
+For players running **Performance Boosts on its own**, v4.0.0 is the biggest leap yet. It delivers remarkably steadier frame pacing across exploration, sieges, and heavy world loading compared to v3.0.0. Disable all your other performance mods and give it a shot yourself. I really think most of you are gonna be blown away by the impact of running standalone v4.0. 
+
+@futurefunktrunks on Discord - feel free to give me feedback
 
 ### Combat & First-Hit Smoothness
 
