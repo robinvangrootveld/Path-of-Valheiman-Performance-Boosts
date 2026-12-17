@@ -26,16 +26,12 @@
 ### Highlights
 - **Full Standalone World & Terrain Engine:** Brings paced terrain rebuilds, direct grass sampling, async location and dungeon streaming, water material caching, and Mistlands mist filtering—cutting stutters over 33.3 ms by **89.7%** and lifting 1% low FPS by **+190.0%** over baseline with no external engine mod required.
 - **Native ValheimAVX 1.1.33 Coexistence:** Automatically yields 14 overlapping world, terrain, and streaming features when ValheimAVX is present while keeping all Path of Valheiman combat, UI, Monolith, and Endgame Halls optimizations active (**-57.1%** lower coexistence update overhead than v3.1.1).
-- **Valheim 1.0.30–1.0.32 & Path of Valheiman 7.5.0–7.5.7 Support:** Full compatibility with Unity 6 (6000.0.85f2), Deep North snow-check short-circuiting, Path of Valheiman 7.5.7 combat/loot/Blight Mist guards, and native handoffs to Path of Valheiman's built-in arena clearing and Hall surface biome checks.
 
 ### Added
 - **Standalone World & Terrain (auto-yielded under ValheimAVX):** Deferred terrain pacing with off-thread collision baking and render reuse, non-blocking async/split location and dungeon streaming, boundary dungeon reload protection, direct grass ground sampling with paced regrowth, water material caching, instant zone instance indexing, Mistlands mist filtering, non-snow biome short-circuits, and rock-collapse coalescing.
 - **Combat, UI & Endgame Halls:** Expanded build-scoped combat gating to 374 verified checks, Path of Valheiman 7.5.7 ranged-trail/loot/Monolith/Blight Mist guards, Endgame Halls distant-room culling, lighting/audio/sky-Hall surface guards, tooltip and Character Sheet pooling/caching, and log-spam plus mid-session memory-cleanup guards.
 
 ### Improved
-- **9-Biome Camera Tour vs. Baseline:**
-  - **Standalone:** Avg FPS 112.28 -> 120.56 (**+7.4%**), 1% Low 15.02 -> 43.55 (**+190.0%**), P99.9 114.99 -> 30.76 ms (**-73.3%**), stutters over 33.3 ms 262 -> 27 (**-89.7%**).
-  - **With ValheimAVX 1.1.33:** Avg FPS 112.28 -> 122.99 (**+9.5%**), 1% Low 15.02 -> 42.46 (**+182.7%**), P99.9 114.99 -> 26.33 ms (**-77.1%**), stutters over 33.3 ms 262 -> 20 (**-92.4%**).
 - **Final Release Polish:**
   - Eliminated duplicate same-frame item tooltip redraws, coalesced redundant layout rebuilds, cached weapon tooltip DPS lookups, and warmed rich item tooltips ahead of first hover.
   - Replaced full-asset image scanning during Equipment Sheet spawn prewarm and time-sliced sheet, hotbar, Gem Board, and Character Sheet setup across calm frames.
