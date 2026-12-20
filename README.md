@@ -35,6 +35,7 @@ You will feel the difference.
 
 
 ### Altar of Summoning
+
 * **Problem:** Activating a boss altar in a dense forest can trigger heavy freezes as the arena dome builds for the first time, hundreds of trees and logs clear at once, and nearby dungeons load mid-fight.
 * **Solution:** Boss dome visuals and summoning effects are warmed quietly in the background so the arena opens smoothly on the very first summon. Tree clearing, burning-log cleanup, and nearby background dungeon loading are paced smoothly across frames without changing boss mechanics, arena size, or drops.
 
@@ -69,7 +70,7 @@ You will feel the difference.
 
 
 
-### Smoother Endgame Halls
+### Halls
 
 * **Distant-Room Visual Culling & Hall Lighting**
 * *Problem:* In dense multi-room Halls, the game keeps drawing distant and wall-blocked rooms, lights, and ember effects all around the dungeon even when solid stone walls or sealed combat doors hide them, while extra real-time shadow lights in Hall lobbies, boss arenas, and trial rooms strain framerates during big fights.
@@ -87,7 +88,7 @@ You will feel the difference.
 
 
 
-### Smoother Monoliths
+### Monoliths
 
 * **Instant Wave Kills, Faster Dome Activation & Smooth Boss Summons**
 * *Problem:* Killing Monolith guardians can trigger expensive full-scene scans on every kill (causing heavy multi-kill AoE freezes), activating a Monolith or boss-altar dome can stall on cold visuals and arena clearing, and idol placement can fire bursts of updates on a single frame.
