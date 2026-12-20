@@ -3,7 +3,6 @@
 
 ![Mod Application and its Performance Pillars](https://raw.githubusercontent.com/robinvangrootveld/Path-of-Valheiman-Performance-Boosts/main/slide_02_mod_application_and_pillars.gif)
 
-![Zero-Interference](https://raw.githubusercontent.com/robinvangrootveld/Path-of-Valheiman-Performance-Boosts/main/slide_03_zero_interference.gif)
 
 ---
 <!-- POV_SLIDES_END -->
@@ -19,18 +18,21 @@
 > **100% Pure Performance — Zero Gameplay Changes**
 > Never alters Path of Valheiman's balance, skill trees, combat math, drop rates, recipes, or design. Works purely behind the scenes for smoother solo and multiplayer play, automatically scaling from 30fps Potato-esque laptops to 165fps Ferrari-esque desktops. Safe to add or remove at any time without affecting saves.
 
+> **Note:**
+> In a clean or light modpack, Performance Boosts + ValheimAVX is the best setup. In heavy modpacks with terrain, grass, weather, or audio overhauls, world-altering mods can occasionally clash with ValheimAVX—and since Performance Boosts auto-yields shared world features to it, you may miss out on the best of both worlds. If you run a heavy overhaul pack, try Performance Boosts standalone for a cleaner fit.
+
+@futurefunktrunks on Discord - feel free to give me feedback
+
 ---
 
 *(See the **Changelog** tab for full release notes.)*
 
 ### v4.0.0
 
-For players running Performance Boosts on its own, v4.0.0 is the biggest leap yet. It delivers remarkably steadier standalone frame pacing compared to earlier versions. You will feel the difference.
+For players running Performance Boosts on its own, v4.0.0 is the biggest leap yet. It delivers remarkably steadier standalone frame pacing compared to earlier versions. 
+You will feel the difference.
 
-> **Note:**
-> In a clean or light modpack, Performance Boosts + ValheimAVX is the best setup. In heavy modpacks with terrain, grass, weather, or audio overhauls, world-altering mods can occasionally clash with ValheimAVX—and since Performance Boosts auto-yields shared world features to it, you may miss out on the best of both worlds. If you run a heavy overhaul pack, try Performance Boosts standalone for a cleaner fit.
 
-@futurefunktrunks on Discord - feel free to give me feedback
 
 ### Altar of Summoning
 * **Problem:** Activating a boss altar in a dense forest can trigger heavy freezes as the arena dome builds for the first time, hundreds of trees and logs clear at once, and nearby dungeons load mid-fight.
