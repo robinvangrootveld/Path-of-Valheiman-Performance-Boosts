@@ -14,7 +14,6 @@
 
 ### Neutral
 - **Addition:** compatibility for Valheim 1.0.32 and Path of Valheiman 7.6.3, including Item Sockets, Quick Cast, Boss Gems, and Crafting Tree updates.
-- **Fixed:** wiki popups appearing behind tooltips, damage previews, and inventory bags.
 
 ## 4.1.0
 
