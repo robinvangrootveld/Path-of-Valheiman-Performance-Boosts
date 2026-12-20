@@ -10,6 +10,7 @@
 
 
 
+
 > **How This Mod Is Built**
 > I manage and orchestrate the design of this mod using multiple tools, including AI tools.
 
@@ -122,9 +123,9 @@ For players running Performance Boosts on its own, v4.0.0 is the biggest leap ye
 * *Solution:* Prepares tooltip card art, fonts, symbols, and reusable UI pools across calm post-spawn frames, keeps recycled tooltip elements alive between hovers while caching unchanged tooltips, and upgrades the Character Sheet with row reuse and visible-first updates.
 
 
-* **Fluid Passive Tree, Craft Tree, Equipment Portrait & HUD UI**
-* *Problem:* Clicking nodes, picking Masteries, switching tabs, or socketing jewels in Path of Valheiman's large trees can trigger multi-tile redraw stalls; first-time and warm inventory opens can hitch on cold 3D portrait setup and raycast scans; and crowded enemy/minion bars, the Buff Strip, and the Book of the Halls add steady per-frame overhead.
-* *Solution:* Updates clicked Passive nodes, Mastery picks, and Jewel sockets immediately while spreading surrounding tile redraws across frames, keeping socketed jewel radius rings and animations 100% immediate. Finishes hidden 3D character portrait preparation across calm startup frames—preserving full live portrait animation smoothness when the Equipment screen is open—and trims warm inventory reopen and Equipment sheet refresh overhead. Adapts Buff Strip timing to buff durations and persistent gem gauges, skips redundant Book of the Halls and covered crafting updates, and coordinates enemy and minion bar refreshes smoothly under one shared budget.
+* **Fluid Skill Tree, Crafting Tree, Equipment Portrait & HUD UI**
+* *Problem:* Opening, closing, switching tabs, panning, zooming, hovering nodes, or socketing jewels in Path of Valheiman's large trees can trigger heavy UI redraw stalls; first-time and warm inventory opens can hitch on cold 3D portrait setup and UI scans; and crowded enemy/minion bars, the Buff Strip, and the Book of the Halls add steady per-frame overhead.
+* *Solution:* Pre-loads both trees quietly across calm frames and keeps tabs, panning, zooming, search typing, node tooltips, Mastery hovers, weapon damage previews, jewel socketing, and batched point commits smooth and responsive with far less idle overhead. Finishes hidden 3D character portrait preparation across calm startup frames—preserving full live portrait animation smoothness when the Equipment screen is open—and trims warm inventory reopen and Equipment sheet refresh overhead. Adapts Buff Strip timing to buff durations and persistent gem gauges, skips redundant Book of the Halls and covered crafting updates, and coordinates enemy and minion bar refreshes smoothly under one shared budget.
 
 
 * **Smooth Background World Auto-Saves, Idle Saves & Minimap Protection**
@@ -142,7 +143,7 @@ For players running Performance Boosts on its own, v4.0.0 is the biggest leap ye
 
 ## Known Upstream / Engine Limits
 
-* **Passive Tree & Craft Tree Switching:** Opening and closing Path of Valheiman's 4,343-node Passive Tree and 1,047-node Craft Tree is buffered by fast window toggling, with deeper tab-switch optimization planned for a dedicated future update.
+* **First-Time Skill & Crafting Tree Pre-Loading:** Path of Valheiman's 4,343-node Skill Tree and 1,047-node Crafting Tree pre-load quietly across calm post-spawn frames; opening either tree immediately after spawning finishes any remaining setup on demand before switching to fast cached opens and tab switches.
 * **Dense Ashlands Endgame Hall Rooms:** Single active Ashlands rooms with 30-enemy waves can still reach 1,800–4,600 draw calls due to room geometry density even with all non-adjacent cells culled.
 * **Teleport First-Time Zone Generation:** Teleporting into unexplored zones containing ungenerated dungeons (such as Burial Chambers) triggers vanilla Valheim's synchronous location placement pass on arrival.
 
@@ -152,7 +153,7 @@ For players running Performance Boosts on its own, v4.0.0 is the biggest leap ye
 
 * **Valheim** 1.0.30 – 1.0.32 (Unity 6 / 6000.0.85f2)
 * **BepInExPack Valheim** (5.4.2360 or compatible)
-* **Path of Valheiman** (7.5.0 – 7.5.7)
+* **Path of Valheiman** (7.5.0 – 7.6.3)
 * **ValheimAVX** (optional — full automatic coexistence with 1.1.33+; yields overlapping world, terrain, grass, water, mist, and streaming modules automatically when **Auto-Yield on Mod Overlap** is enabled while keeping all Path of Valheiman combat, UI, Monolith, and Endgame Hall optimizations active)
 * Client-side only — works in both **solo** and **multiplayer** with no server install required. Zero changes to Path of Valheiman balance, combat math, drops, or visuals.
 
